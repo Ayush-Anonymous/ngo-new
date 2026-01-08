@@ -1,0 +1,187 @@
+{
+  "organization": {
+    "name": "HopeHarbor Foundation",
+    "tagline": "Empowering Lives, Building Futures",
+    "description": "We are dedicated to creating lasting change in communities around the world through education, healthcare, and sustainable development initiatives.",
+    "founded": "2010",
+    "email": "contact@hopeharbor.org",
+    "phone": "+1 (555) 123-4567",
+    "address": "123 Hope Street, New York, NY 10001"
+  },
+  "hero": {
+    "headline": "Together, We Can Change The World",
+    "subheadline": "Join us in our mission to provide education, healthcare, and hope to communities in need across the globe.",
+    "ctaText": "Make a Difference",
+    "ctaSecondary": "Learn More",
+    "stats": [
+      { "value": 50000, "label": "Lives Changed", "suffix": "+" },
+      { "value": 120, "label": "Countries Reached", "suffix": "" },
+      { "value": 15, "label": "Years of Impact", "suffix": "+" }
+    ]
+  },
+  "about": {
+    "title": "Who We Are",
+    "subtitle": "A Global Movement for Good",
+    "description": "For over 15 years, HopeHarbor Foundation has been at the forefront of humanitarian efforts worldwide. We believe that every person deserves access to education, clean water, healthcare, and opportunities to thrive.",
+    "mission": "Our mission is to empower the world's most vulnerable communities through sustainable programs that create lasting change.",
+    "vision": "A world where every individual has the opportunity to reach their full potential, regardless of their circumstances.",
+    "highlights": [
+      {
+        "title": "Education First",
+        "description": "We've built over 200 schools and provided scholarships to 15,000+ students across developing nations."
+      },
+      {
+        "title": "Healthcare Access",
+        "description": "Our medical clinics serve 100,000+ patients annually with free healthcare services."
+      },
+      {
+        "title": "Clean Water",
+        "description": "We've installed 500+ water wells providing clean drinking water to remote villages."
+      }
+    ]
+  },
+  "impact": {
+    "title": "Our Impact",
+    "subtitle": "Measurable Change, Lasting Results",
+    "stats": [
+      { "value": 56, "label": "Million Raised", "prefix": "$", "suffix": "M" },
+      { "value": 589535, "label": "Beneficiaries Helped", "suffix": "+" },
+      { "value": 16788, "label": "Active Volunteers", "suffix": "" },
+      { "value": 45, "label": "Partner Organizations", "suffix": "+" }
+    ]
+  },
+  "programs": [
+    {
+      "id": "education",
+      "title": "Education & Skills",
+      "description": "Providing quality education and vocational training to empower the next generation with knowledge and skills for a brighter future.",
+      "icon": "education",
+      "color": "primary",
+      "stats": { "value": "15K+", "label": "Students Enrolled" }
+    },
+    {
+      "id": "healthcare",
+      "title": "Health & Wellness",
+      "description": "Delivering essential healthcare services, medical camps, and health education programs to underserved communities.",
+      "icon": "health",
+      "color": "secondary",
+      "stats": { "value": "100K+", "label": "Patients Treated" }
+    },
+    {
+      "id": "water",
+      "title": "Water & Sanitation",
+      "description": "Building sustainable water infrastructure and promoting hygiene practices for healthier communities.",
+      "icon": "water",
+      "color": "accent",
+      "stats": { "value": "500+", "label": "Wells Built" }
+    },
+    {
+      "id": "community",
+      "title": "Community Development",
+      "description": "Fostering sustainable livelihoods through microfinance, skill development, and entrepreneurship programs.",
+      "icon": "community",
+      "color": "dark",
+      "stats": { "value": "25K+", "label": "Families Supported" }
+    }
+  ],
+  "causes": [
+    {
+      "id": 1,
+      "title": "Build Schools for Rural Children",
+      "description": "Help us construct modern educational facilities in remote villages where children walk miles for basic education.",
+      "raised": 78000,
+      "goal": 150000,
+      "donors": 1250,
+      "category": "Education"
+    },
+    {
+      "id": 2,
+      "title": "Clean Water Initiative",
+      "description": "Provide clean, safe drinking water to communities suffering from waterborne diseases and water scarcity.",
+      "raised": 45000,
+      "goal": 80000,
+      "donors": 890,
+      "category": "Water"
+    },
+    {
+      "id": 3,
+      "title": "Healthcare for All",
+      "description": "Support our mobile medical units that bring essential healthcare services to underserved remote areas.",
+      "raised": 92000,
+      "goal": 120000,
+      "donors": 1560,
+      "category": "Health"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Sarah Johnson",
+      "role": "Long-term Donor",
+      "quote": "HopeHarbor Foundation has shown me exactly where my donations go. The transparency and impact reports make me confident that my contributions are making a real difference.",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "Dr. Michael Chen",
+      "role": "Volunteer Doctor",
+      "quote": "Volunteering with HopeHarbor has been the most rewarding experience of my medical career. The organization's commitment to sustainable change is truly inspiring.",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "name": "Amara Okonkwo",
+      "role": "Scholarship Recipient",
+      "quote": "Thanks to HopeHarbor's education program, I became the first person in my village to attend university. Now I'm giving back as a teacher in my community.",
+      "rating": 5
+    }
+  ],
+  "team": [
+    {
+      "id": 1,
+      "name": "Dr. Elizabeth Harper",
+      "role": "Founder & CEO",
+      "bio": "A visionary leader with 25 years of experience in international development and humanitarian work."
+    },
+    {
+      "id": 2,
+      "name": "James Morrison",
+      "role": "Director of Operations",
+      "bio": "Oversees global operations ensuring efficient program delivery across all regions."
+    },
+    {
+      "id": 3,
+      "name": "Dr. Priya Sharma",
+      "role": "Head of Healthcare Programs",
+      "bio": "Leading our healthcare initiatives with expertise in public health and community medicine."
+    },
+    {
+      "id": 4,
+      "name": "David Kimani",
+      "role": "Education Program Director",
+      "bio": "Passionate about transforming lives through education and youth empowerment."
+    }
+  ],
+  "partners": [
+    "United Nations",
+    "World Health Organization", 
+    "UNICEF",
+    "Red Cross",
+    "Gates Foundation"
+  ],
+  "footer": {
+    "description": "HopeHarbor Foundation is a registered 501(c)(3) nonprofit organization. All donations are tax-deductible to the extent allowed by law.",
+    "quickLinks": [
+      { "label": "About Us", "href": "#about" },
+      { "label": "Our Programs", "href": "#programs" },
+      { "label": "Get Involved", "href": "#volunteer" },
+      { "label": "Donate", "href": "#donate" }
+    ],
+    "socialLinks": [
+      { "platform": "Facebook", "url": "#" },
+      { "platform": "Twitter", "url": "#" },
+      { "platform": "Instagram", "url": "#" },
+      { "platform": "LinkedIn", "url": "#" }
+    ]
+  }
+}

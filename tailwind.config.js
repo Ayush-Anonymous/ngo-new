@@ -1,0 +1,90 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          50: '#fdf4f3',
+          100: '#fce8e6',
+          200: '#f9d5d1',
+          300: '#f4b4ac',
+          400: '#ec867a',
+          500: '#e05a4a',
+          600: '#cc3f2e',
+          700: '#ab3224',
+          800: '#8d2d22',
+          900: '#762c23',
+          950: '#40130e',
+        },
+        secondary: {
+          50: '#f0fdf6',
+          100: '#dcfceb',
+          200: '#bbf7d7',
+          300: '#85efb8',
+          400: '#48de91',
+          500: '#20c56f',
+          600: '#14a359',
+          700: '#148049',
+          800: '#15653d',
+          900: '#135334',
+          950: '#042e1b',
+        },
+        accent: {
+          50: '#fffbeb',
+          100: '#fef3c7',
+          200: '#fde68a',
+          300: '#fcd34d',
+          400: '#fbbf24',
+          500: '#f59e0b',
+          600: '#d97706',
+          700: '#b45309',
+          800: '#92400e',
+          900: '#78350f',
+          950: '#451a03',
+        },
+        dark: {
+          50: '#f7f7f8',
+          100: '#efeef0',
+          200: '#dbd9de',
+          300: '#bbb8c1',
+          400: '#95919f',
+          500: '#787484',
+          600: '#625e6c',
+          700: '#514d59',
+          800: '#46434b',
+          900: '#2d2b31',
+          950: '#1a191c',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        serif: ['Playfair Display', 'Georgia', 'serif'],
+        display: ['Outfit', 'system-ui', 'sans-serif'],
+      },
+      animation: {
+        'float': 'float 6s ease-in-out infinite',
+        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'gradient': 'gradient 8s ease infinite',
+      },
+      keyframes: {
+        float: {
+          '0%, 100%': { transform: 'translateY(0px)' },
+          '50%': { transform: 'translateY(-20px)' },
+        },
+        gradient: {
+          '0%, 100%': { backgroundPosition: '0% 50%' },
+          '50%': { backgroundPosition: '100% 50%' },
+        },
+      },
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+        'hero-pattern': 'linear-gradient(135deg, rgba(224, 90, 74, 0.9) 0%, rgba(20, 163, 89, 0.85) 100%)',
+      },
+    },
+  },
+  plugins: [],
+}
